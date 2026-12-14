@@ -2,7 +2,7 @@
     <sys_dictionary action="INSERT_OR_UPDATE" element="descripion" table="x_2344544_wishlist_wish_item">
         <active>true</active>
         <array>false</array>
-        <attributes/>
+        <attributes>edge_encryption_enabled=true</attributes>
         <audit>false</audit>
         <calculation/>
         <choice>0</choice>
@@ -27,7 +27,7 @@
         <formula/>
         <function_definition/>
         <function_field>false</function_field>
-        <internal_type display_value="String">string</internal_type>
+        <internal_type display_value="HTML">html</internal_type>
         <mandatory>false</mandatory>
         <max_length>140</max_length>
         <name>x_2344544_wishlist_wish_item</name>
@@ -54,7 +54,7 @@
         <sys_scope display_value="WishList">00769d8a83059310f620c8a6feaad377</sys_scope>
         <sys_update_name>sys_dictionary_x_2344544_wishlist_wish_item_descripion</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-14 10:37:06</sys_updated_on>
+        <sys_updated_on>2026-12-14 11:09:27</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
